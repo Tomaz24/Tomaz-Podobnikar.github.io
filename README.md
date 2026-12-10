@@ -33,6 +33,12 @@ python -m http.server
 
 See [`docs/citations.md`](docs/citations.md).
 
+## Tools
+
+- [Prostorski informacijski sistem (PIS)](https://pis.eprostor.gov.si/pis/orodja) —
+  spatial data quality and validation tools, authored by Tomaž
+  Podobnikar for the Ministry of the Environment and Spatial Planning (MOP).
+
 ## Contact
 
 podobnikar@gmail.com
