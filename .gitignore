@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Large originals — never commit
+*.zip
+maps/*_fullres*
+maps/*.tif
+maps/*.tiff
+
+# Git internals / build artifacts
+node_modules/
+_site/
+.cache/

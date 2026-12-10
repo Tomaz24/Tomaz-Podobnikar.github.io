@@ -1,0 +1,27 @@
+Copyright (c) 2026 Tomaž Podobnikar. All Rights Reserved.
+
+This license applies ONLY to the original material authored solely
+by Tomaž Podobnikar and published in this repository, namely:
+
+  - the source code of this website (HTML, CSS, JavaScript);
+  - the original text written solely by the author;
+  - the original map designs and cartographic processing created
+    solely by the author (e.g. the analytical hillshading maps in
+    maps/Podobnikar_Analytical_hillshading_SLO_option_*.jpg).
+
+No part of this original material may be copied, modified, merged,
+published, distributed, sublicensed, or sold without the prior
+written permission of the copyright holder.
+
+This license does NOT apply to:
+  - third-party datasets and base data (see NOTICE.md);
+  - maps co-authored with or published by third parties, in
+    particular "Karta površja Slovenije" (2005), © Geodetska
+    uprava RS (see NOTICE.md);
+  - journal articles and their published figures (publisher
+    copyright, see NOTICE.md);
+  - any material explicitly marked with a different license.
+
+Requests for permission: podobnikar@gmail.com
+Original high-resolution maps are NOT hosted in this repository
+and are available on request only.

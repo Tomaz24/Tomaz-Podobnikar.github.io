@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use or reference this material, please cite as below."
+type: software
+title: "Portfolio & Maps — Tomaž Podobnikar"
+abstract: "Portfolio site, map previews, and publications by Tomaž Podobnikar."
+authors:
+  - family-names: Podobnikar
+    given-names: Tomaž
+    affiliation: "ZRC SAZU, Institute of Anthropological and Spatial Studies"
+year: 2026
+version: "1.0.0"
+date-released: "2026-12-10"
+url: "https://tomaz-podobnikar.github.io"
+repository-code: "https://github.com/Tomaz-Podobnikar/Tomaz-Podobnikar.github.io"
+license-url: "https://github.com/Tomaz-Podobnikar/Tomaz-Podobnikar.github.io/blob/main/LICENSE"
+keywords:
+  - cartography
+  - geospatial
+  - digital terrain model
+  - hillshading
+  - Slovenia
