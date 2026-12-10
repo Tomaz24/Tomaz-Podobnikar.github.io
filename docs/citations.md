@@ -1,70 +1,38 @@
-# \# Publications — Tomaž Podobnikar
+﻿# Publications — Tomaž Podobnikar
 
-# 
+## Peer-reviewed articles
 
-# \## Peer-reviewed articles
+### 2026
 
-# 
+- Podobnikar, T. (2026). Rethinking Spatial Data Quality:
+  A Socio-Technical and Lifecycle Framework for Trustworthy
+  Geospatial Information. *Information*, 17(11).
+  [doi:10.3390/info17111107](https://doi.org/10.3390/info17111107)
 
-# \### 2026
+### 2012
 
-# \- Podobnikar, T. (2026). Rethinking Spatial Data Quality:
+- Podobnikar, T. (2012). Multidirectional Visibility Index for
+  Analytical Shading Enhancement. *The Cartographic Journal*,
+  49(3), 195–207.
+  [doi:10.1179/1743277412Y.0000000012](https://doi.org/10.1179/1743277412Y.0000000012)
 
-# &#x20; A Socio-Technical and Lifecycle Framework for Trustworthy
+### 2005
 
-# &#x20; Geospatial Information. \*Information\*, 17(11).
+- Podobnikar, T. (2005). Production of integrated digital terrain
+  model from multiple datasets of different quality.
+  *International Journal of Geographical Information Science*,
+  19(1), 69–89.
+  [doi:10.1080/13658810412331280130](https://doi.org/10.1080/13658810412331280130)
 
-# &#x20; \[doi:10.3390/info17111107](https://doi.org/10.3390/info17111107)
+## Software
 
-# 
+- Podobnikar, T. (2024–2026). *Prostorski informacijski sistem
+  (PIS) — programmes for spatial data quality*. Ministry of the
+  Environment and Spatial Planning (MOP).
+  [Access the tools](https://pis.eprostor.gov.si/pis/orodja)
 
-# \### 2012
+## Maps
 
-# \- Podobnikar, T. (2012). Multidirectional Visibility Index for
-
-# &#x20; Analytical Shading Enhancement. \*The Cartographic Journal\*,
-
-# &#x20; 49(3), 195–207.
-
-# &#x20; \[doi:10.1179/1743277412Y.0000000012](https://doi.org/10.1179/1743277412Y.0000000012)
-
-# 
-
-# \### 2005
-
-# \- Podobnikar, T. (2005). Production of integrated digital terrain
-
-# &#x20; model from multiple datasets of different quality.
-
-# &#x20; \*International Journal of Geographical Information Science\*,
-
-# &#x20; 19(1), 69–89.
-
-# &#x20; \[doi:10.1080/13658810412331280130](https://doi.org/10.1080/13658810412331280130)
-
-# 
-
-# \## Software
-
-# 
-
-# \- Podobnikar, T. (2024–2026). \*Prostorski informacijski sistem
-
-# &#x20; (PIS) — programmes for spatial data quality\*. Ministry of the
-
-# &#x20; Environment and Spatial Planning (MOP).
-
-# &#x20; \[Access the tools](https://pis.eprostor.gov.si/pis/orodja)
-
-# 
-
-# \## Maps
-
-# 
-
-# \- \*Karta površja Slovenije\* (2005). 1 : 250.000. Publisher:
-
-# &#x20; Geodetska uprava RS.
-
-# &#x20; See \[maps/karta-povrsja-slovenije.md](../maps/karta-povrsja-slovenije.md).
-
+- *Karta površja Slovenije* (2005). 1 : 250.000. Publisher:
+  Geodetska uprava RS.
+  See [maps/karta-povrsja-slovenije.md](../maps/karta-povrsja-slovenije.md).

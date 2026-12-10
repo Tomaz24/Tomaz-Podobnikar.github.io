@@ -39,7 +39,7 @@ python -m http.server
 
 ## Publications
 
-See [Full publication list](https://tomaz-podobnikar.github.io/docs/citations.html).
+See [`docs/citations.md`](docs/citations.md).
 
 ## Contact
 
@@ -47,4 +47,4 @@ podobnikar@gmail.com
 
 ---
 
-*Slovenian version: [index.sl.html](https://tomaz-podobnikar.github.io/index.sl.html)*
+*Slovenian version: [README.sl.md](README.sl.md)*

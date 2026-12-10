@@ -40,7 +40,7 @@ python -m http.server
 
 ## Publikacije
 
-Glej [Celoten seznam publikacij](https://tomaz-podobnikar.github.io/docs/citations.html).
+Glej [`docs/citations.md`](docs/citations.md).
 
 ## Kontakt
 
@@ -48,4 +48,4 @@ podobnikar@gmail.com
 
 ---
 
-*Angleška različica: [index.html](https://tomaz-podobnikar.github.io/index.html)*
+*Angleška različica: [README.md](README.md)*
