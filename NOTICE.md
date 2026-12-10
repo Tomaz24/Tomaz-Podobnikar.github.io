@@ -7,8 +7,8 @@ holders.
 
 ## Hillshading maps
 
-`maps/Podobnikar_Analytical_hillshading_SLO_option_1.jpg` …
-`maps/Podobnikar_Analytical_hillshading_SLO_option_5.jpg`
+- [`maps/Podobnikar_Analytical_hillshading_SLO_option_1.jpg`](maps/Podobnikar_Analytical_hillshading_SLO_option_1.jpg)
+  … [`_option_5.jpg`](maps/Podobnikar_Analytical_hillshading_SLO_option_5.jpg)
 
 - Author: Tomaž Podobnikar (sole author).
 - Underlying maps and processing: © Tomaž Podobnikar.
@@ -29,17 +29,20 @@ holders.
 - Printing: Geodetski inštitut Slovenije.
 - Reproduction in whole or in part without permission from
   Geodetska uprava RS is prohibited.
-- `maps/Podobnikar_Karta_povrsja_Slovenije.jpg` and
-  `maps/Podobnikar_Karta_povrsja_Slovenije_opis.pdf` are
-  low-resolution previews hosted for portfolio purposes only.
-  High-resolution originals are available on request from the
-  publisher.
+
+Previews hosted for portfolio purposes only:
+
+- [Map preview — `Podobnikar_Karta_povrsja_Slovenije.jpg`](maps/Podobnikar_Karta_povrsja_Slovenije.jpg)
+- [Map description — `Podobnikar_Karta_povrsja_Slovenije_opis.pdf` (opens in native PDF viewer)](https://raw.githubusercontent.com/Tomaz-Podobnikar/Tomaz-Podobnikar.github.io/main/maps/Podobnikar_Karta_povrsja_Slovenije_opis.pdf)
+
+High-resolution originals are available on request from the
+publisher.
 
 ## Encyclopedia entries
 
 ### "Osebnosti" — Veliki slovenski biografski leksikon (2008)
 
-- `docs/Podobnikar_Tomaz_Osebnosti_VSL_Mladinska_knjiga_2008.pdf`
+- [Excerpt — `Podobnikar_Tomaz_Osebnosti_VSL_Mladinska_knjiga_2008.pdf` (opens in native PDF viewer)](https://raw.githubusercontent.com/Tomaz-Podobnikar/Tomaz-Podobnikar.github.io/main/docs/Podobnikar_Tomaz_Osebnosti_VSL_Mladinska_knjiga_2008.pdf)
 - © 2008 Mladinska knjiga. Excerpt reproduced for portfolio
   reference only; all rights remain with the publisher.
 - Bibliographic record: <https://www.dlib.si/details/URN:NBN:SI:doc-CVEMQ3HH>
