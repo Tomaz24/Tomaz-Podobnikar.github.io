@@ -6,6 +6,11 @@ Portfolio in predogledi kart Tomaža Podobnikarja.
 
 *Samo predogled — originalna karta visoke ločljivosti je na voljo na zahtevo.*
 
+## Karte
+
+- [Karta površja Slovenije (2005) — podrobnosti, viri, licenciranje](maps/karta-povrsja-slovenije.md)
+- Predogledi analitičnega senčenja — glej mapo [`maps/`](maps/)
+
 ## Vsebina
 
 - `index.html` — angleška portfolio stran

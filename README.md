@@ -6,6 +6,11 @@ Portfolio site and map previews by Tomaž Podobnikar.
 
 *Preview only — original high-resolution map available on request.*
 
+## Maps
+
+- [Karta površja Slovenije (2005) — details, sources, licensing](maps/karta-povrsja-slovenije.md)
+- Analytical hillshading previews — see the [`maps/`](maps/) folder
+
 ## Contents
 
 - `index.html` — English portfolio page
