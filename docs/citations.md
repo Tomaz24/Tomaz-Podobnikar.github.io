@@ -6,35 +6,55 @@
 
 # 
 
-# 1\. Podobnikar, T. (2012). Multidirectional Visibility Index for
+# \### 2026
 
-# &#x20;  Analytical Shading Enhancement. \*The Cartographic Journal\*,
+# \- Podobnikar, T. (2026). Rethinking Spatial Data Quality:
 
-# &#x20;  49(3), 195–207.
+# &#x20; A Socio-Technical and Lifecycle Framework for Trustworthy
 
-# &#x20;  \[doi:10.1179/1743277412Y.0000000012](https://doi.org/10.1179/1743277412Y.0000000012)
+# &#x20; Geospatial Information. \*Information\*, 17(11).
 
-# 
-
-# 2\. Podobnikar, T. (2005). Production of integrated digital terrain
-
-# &#x20;  model from multiple datasets of different quality.
-
-# &#x20;  \*International Journal of Geographical Information Science\*,
-
-# &#x20;  19(1), 69–89.
-
-# &#x20;  \[doi:10.1080/13658810412331280130](https://doi.org/10.1080/13658810412331280130)
+# &#x20; \[doi:10.3390/info17111107](https://doi.org/10.3390/info17111107)
 
 # 
 
-# 3\. Podobnikar, T. (2026). Rethinking Spatial Data Quality:
+# \### 2012
 
-# &#x20;  A Socio-Technical and Lifecycle Framework for Trustworthy
+# \- Podobnikar, T. (2012). Multidirectional Visibility Index for
 
-# &#x20;  Geospatial Information. \*Information\*, 17(11).
+# &#x20; Analytical Shading Enhancement. \*The Cartographic Journal\*,
 
-# &#x20;  \[doi:10.3390/info17111107](https://doi.org/10.3390/info17111107)
+# &#x20; 49(3), 195–207.
+
+# &#x20; \[doi:10.1179/1743277412Y.0000000012](https://doi.org/10.1179/1743277412Y.0000000012)
+
+# 
+
+# \### 2005
+
+# \- Podobnikar, T. (2005). Production of integrated digital terrain
+
+# &#x20; model from multiple datasets of different quality.
+
+# &#x20; \*International Journal of Geographical Information Science\*,
+
+# &#x20; 19(1), 69–89.
+
+# &#x20; \[doi:10.1080/13658810412331280130](https://doi.org/10.1080/13658810412331280130)
+
+# 
+
+# \## Software
+
+# 
+
+# \- Podobnikar, T. (2024–2026). \*Prostorski informacijski sistem
+
+# &#x20; (PIS) — programmes for spatial data quality\*. Ministry of the
+
+# &#x20; Environment and Spatial Planning (MOP).
+
+# &#x20; \[Access the tools](https://pis.eprostor.gov.si/pis/orodja)
 
 # 
 

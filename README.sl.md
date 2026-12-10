@@ -1,9 +1,3 @@
-
----
-
-## Corrected `README.sl.md`
-
-```markdown
 # Portfolio in karte — Tomaž Podobnikar
 
 Portfolio in predogledi kart Tomaža Podobnikarja.
@@ -37,6 +31,12 @@ python -m http.server
   glej [`NOTICE.md`](NOTICE.md).
 - Originali visoke ločljivosti **niso** v tem repozitoriju; zahtevo
   pošljite na podobnikar@gmail.com.
+
+## Orodja
+
+- [Prostorski informacijski sistem (PIS)](https://pis.eprostor.gov.si/pis/orodja) —
+  orodja za kakovost in validacijo prostorskih podatkov, ki jih je
+  izdelal Tomaž Podobnikar za Ministrstvo za okolje in prostor (MOP).
 
 ## Publikacije
 
