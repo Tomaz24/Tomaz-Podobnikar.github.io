@@ -8,14 +8,16 @@ Portfolio site and map previews by Tomaž Podobnikar.
 
 ## Contents
 
-- `index.html` — portfolio page
-- `assets/` — video and other media
-- `maps/` — low-resolution map previews and map descriptions
+- `index.html` — English portfolio page
+- `index.sl.html` — Slovenian portfolio page
+- `assets/` — stylesheet, video, and other media
+- `maps/` — low-resolution map previews and descriptions
 - `docs/` — CV, portfolio PDF, publications list
+- `LICENSE`, `NOTICE.md` — licensing and attribution
 
 ## View locally
 
-Open `index.html` in a browser, or run:
+Open `index.html` (English) or `index.sl.html` (Slovenian) in a browser, or serve the folder:
 
 ```bash
 python -m http.server
@@ -37,7 +39,7 @@ python -m http.server
 
 ## Publications
 
-See [`docs/citations.md`](docs/citations.md).
+See [Full publication list](https://tomaz-podobnikar.github.io/docs/citations.html).
 
 ## Contact
 
@@ -45,4 +47,4 @@ podobnikar@gmail.com
 
 ---
 
-*Slovenian version: [README.sl.md](README.sl.md)*
+*Slovenian version: [index.sl.html](https://tomaz-podobnikar.github.io/index.sl.html)*

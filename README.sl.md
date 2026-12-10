@@ -1,3 +1,9 @@
+
+---
+
+## Corrected `README.sl.md`
+
+```markdown
 # Portfolio in karte — Tomaž Podobnikar
 
 Portfolio in predogledi kart Tomaža Podobnikarja.
@@ -8,14 +14,16 @@ Portfolio in predogledi kart Tomaža Podobnikarja.
 
 ## Vsebina
 
-- `index.html` — portfolio stran
-- `assets/` — video in druga gradiva
-- `maps/` — predogledi kart nizke ločljivosti in opisi kart
+- `index.html` — angleška portfolio stran
+- `index.sl.html` — slovenska portfolio stran
+- `assets/` — slogovna datoteka, video in druga gradiva
+- `maps/` — predogledi kart nizke ločljivosti in opisi
 - `docs/` — CV, portfolio PDF, seznam publikacij
+- `LICENSE`, `NOTICE.md` — licenciranje in atribucija
 
 ## Ogled lokalno
 
-Odprite `index.html` v brskalniku ali zaženite:
+Odprite `index.sl.html` (slovensko) ali `index.html` (angleško) v brskalniku, ali zaženite:
 
 ```bash
 python -m http.server
@@ -32,7 +40,7 @@ python -m http.server
 
 ## Publikacije
 
-Glej [`docs/citations.md`](docs/citations.md).
+Glej [Celoten seznam publikacij](https://tomaz-podobnikar.github.io/docs/citations.html).
 
 ## Kontakt
 
@@ -40,4 +48,4 @@ podobnikar@gmail.com
 
 ---
 
-*Angleška različica: [README.md](README.md)*
+*Angleška različica: [index.html](https://tomaz-podobnikar.github.io/index.html)*
